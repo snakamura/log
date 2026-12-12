@@ -2,6 +2,10 @@
 
 ## 2026
 
+### Dec.
+
+- [Using mutable vectors with linear types](./2026/12/linear_vector.html) [haskell]
+
 ### Nov.
 
 - [Serializing and deserializing free monads](./2026/11/serialize_free.html) [haskell]
