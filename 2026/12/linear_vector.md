@@ -1,6 +1,6 @@
 # Using mutable vectors with linear types
 
-You can use `ST` and [`Data.Vector.Mutable.MVector`](https://hackage-content.haskell.org/package/vector-0.13.2.0/docs/Data-Vector-Mutable.html#v:MVector) when you want to use mutable vectors.
+Imagine that you want to use mutable vectors for some algorithms. You can use `ST` and [`Data.Vector.Mutable.MVector`](https://hackage-content.haskell.org/package/vector-0.13.2.0/docs/Data-Vector-Mutable.html#v:MVector).
 
 ```
 import Control.Monad.ST
