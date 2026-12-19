@@ -63,9 +63,9 @@ fill n v = foldr step v [0 .. n - 1]
       Ur m' -> MLV.push (m' * 42) v
 ```
 
-You can create an empty vector using [`Data.Vector.Mutable.Linear.empty`](https://hackage-content.haskell.org/package/linear-base-0.8.1/docs/Data-Vector-Mutable-Linear.html#v:empty), but since it takes a function of type `Vector a %1 -> b` where `b` must be `Movable`, you cannot take this vector outside the function.
+[`Data.Vector.Mutable.Linear.empty`](https://hackage-content.haskell.org/package/linear-base-0.8.1/docs/Data-Vector-Mutable-Linear.html#v:empty) creates an empty vector, but since it takes a function of type `Vector a %1 -> b` where `b` must be `Movable`, you cannot take this vector outside the function.
 
-Use `MLV.freeze` to get `Vector` wrapped in [`Ur`](https://hackage-content.haskell.org/package/linear-base-0.8.1/docs/Data-Unrestricted-Linear.html#t:Ur) once you've finished working with the mutable vector. Since the type of data constructor `Ur` is `a -> Ur a`, you cannot put a linear value into it. It means you cannot write this `complicated'`.
+Use `MLV.freeze` to get `Vector` wrapped in [`Ur`](https://hackage-content.haskell.org/package/linear-base-0.8.1/docs/Data-Unrestricted-Linear.html#t:Ur) once you've finished working with the mutable vector. Notice that you cannot put a linear value into `Ur` since the type of data constructor `Ur` is `a -> Ur a`. It means you cannot write this `complicated'`.
 
 ```
 complicated' :: Int -> Ur (MLV.Vector Int)
